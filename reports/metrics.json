@@ -1,0 +1,28 @@
+{
+  "rows": 5000,
+  "default_rate": 0.106,
+  "metrics": {
+    "roc_auc": 0.8050021683742614,
+    "gini": 0.6100043367485228,
+    "ks": 0.47156719249742507,
+    "accuracy": 0.9048,
+    "baseline_accuracy_all_good": 0.8944,
+    "default_rate": 0.1056,
+    "confusion": {
+      "tn": 1097,
+      "fp": 21,
+      "fn": 98,
+      "tp": 34
+    }
+  },
+  "assumptions": {
+    "lgd": 0.45,
+    "revenue_rate": 0.12
+  },
+  "expected_loss_model": 28183141.91777625,
+  "expected_loss_actual": 25396200.0,
+  "best_threshold": 0.12,
+  "best_profit": 20064660.0,
+  "approve_share_at_best": 0.7808,
+  "profit_approve_all": 9897840.0
+}
